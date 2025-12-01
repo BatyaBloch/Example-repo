@@ -288,8 +288,8 @@ function App() {
     <div className="app">
       <header className="app-header">
         <div className="header-content">
-          <h1>Oh the places we'll go!</h1>
-          <p className="subtitle">Family adventure planner</p>
+          <h1>Activity Planner</h1>
+          <p className="subtitle">Find activities for your family</p>
           <div style={{ position: 'absolute', top: '0.5rem', right: '0', display: 'flex', gap: '0.5rem' }}>
             <button 
               className="button button-settings" 
