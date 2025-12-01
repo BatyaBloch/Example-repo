@@ -1,0 +1,205 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f8f9fa;
+}
+
+.app-header {
+  padding: 1.5rem 2rem;
+  background: white;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.app-header h1 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin: 0;
+  color: #212529;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: #6c757d;
+  margin: 0.25rem 0 0;
+  font-weight: 400;
+  text-align: center;
+}
+
+.button-settings {
+  position: relative;
+  background: white !important;
+  color: #6c757d;
+  border: none;
+  padding: 0.5rem;
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 4px;
+  width: auto;
+  min-width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button-settings:hover {
+  color: #212529;
+  background: #f8f9fa !important;
+}
+
+.app-main {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+}
+
+.family-info {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.family-label {
+  color: white;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.family-members {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.family-member-tag {
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.homebase-display {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.homebase-label {
+  color: white;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.homebase-address {
+  color: white;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.welcome-message {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #6c757d;
+  border: 1px solid #e9ecef;
+}
+
+.welcome-message p {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.activities-section {
+  margin-top: 1.5rem;
+}
+
+.section-title {
+  color: #212529;
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
+.button {
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: inherit;
+}
+
+.button-primary {
+  background: #212529;
+  color: white;
+}
+
+.button-primary:hover {
+  background: #495057;
+}
+
+.button-secondary {
+  background: #f8f9fa;
+  color: #212529;
+  border: 1px solid #dee2e6;
+}
+
+.button-secondary:hover {
+  background: #e9ecef;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .app-header {
+    padding: 1rem;
+  }
+
+  .app-header h1 {
+    font-size: 1.5rem;
+    padding-right: 50px;
+  }
+
+  .subtitle {
+    font-size: 0.8125rem;
+  }
+
+  .button-settings {
+    top: 0.25rem;
+    font-size: 1.125rem;
+  }
+
+  .app-main {
+    padding: 1rem;
+  }
+
+  .header-content {
+    position: relative;
+  }
+}

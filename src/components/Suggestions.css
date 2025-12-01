@@ -1,0 +1,73 @@
+.suggestions-section {
+  margin-bottom: 1.5rem;
+}
+
+.suggestions-title {
+  color: #212529;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
+.suggestions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  /* Ensure we don't show more than intended */
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.suggestion-card-wrapper {
+  cursor: pointer;
+}
+
+.see-more-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.button-see-more,
+.button-see-less {
+  background: white;
+  color: #212529;
+  border: 1px solid #dee2e6;
+  padding: 0.625rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: inherit;
+}
+
+.button-see-more:hover,
+.button-see-less:hover {
+  background: #f8f9fa;
+  border-color: #adb5bd;
+}
+
+.button-see-more:active,
+.button-see-less:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 1024px) {
+  .suggestions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .suggestions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .button-see-more,
+  .button-see-less {
+    width: 100%;
+    padding: 0.875rem 1.5rem;
+  }
+}
+
